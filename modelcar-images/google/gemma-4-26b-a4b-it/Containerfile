@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi-micro:9.8-1794184668
+FROM registry.access.redhat.com/ubi9/ubi-micro:9.9-1794478307
 
 COPY models/*.json /models/
 COPY models/*.jinja /models/
