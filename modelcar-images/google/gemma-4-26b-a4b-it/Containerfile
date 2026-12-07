@@ -1,0 +1,9 @@
+FROM registry.access.redhat.com/ubi9/ubi-micro:9.8-1782840931
+
+COPY models/*.json /models/
+COPY models/*.jinja /models/
+
+COPY models/model-00001-of-00002.safetensors /models/
+COPY models/model-00002-of-00002.safetensors /models/
+
+USER 1001
